@@ -28,6 +28,8 @@ Our work has identified a gap in having a feasible metric that can measure the v
 
 Open [https://chaosikaros.github.io/OVVA/webxr/](https://chaosikaros.github.io/OVVA/webxr/) on a headset, computer or phone to try the two-stage OVVA test. Instructions are available in English and Chinese.
 
+> **Render resolution limit.** Even at the 500% setting, WebXR’s maximum per-eye render resolution may be lower than in the native Unity PC version on the same headset. The browser or XR runtime can cap the requested scale. When comparing results, use the actual per-eye pixel dimensions shown on the result card.
+
 | Open it on | What you can do |
 | --- | --- |
 | A WebXR headset browser or a PC with an active VR headset | Select **Enter VR** to measure central acuity and peripheral clarity. Set the viewing eye and request a render scale from 10% to 500%. The report shows the measured per-eye rendering resolution. |
