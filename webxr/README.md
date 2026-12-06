@@ -1,5 +1,7 @@
 # OVVA WebXR
 
+Open the browser edition at [https://chaosikaros.github.io/OVVA/webxr/](https://chaosikaros.github.io/OVVA/webxr/).
+
 This folder is a standalone, bilingual browser implementation of the OVVA recognition task. The default language is English. The language switch also updates headset instructions, result interpretation, figures and the PNG export. All application assets and aggregated study data are local. There is no account, analytics, backend or public score upload.
 
 ## Run on a computer
@@ -29,7 +31,7 @@ Open **History** and check the tests you want, or choose **Select all**. The sel
 
 1. In the GitHub repository, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
 2. Push the WebXR files and [Pages workflow](../.github/workflows/pages.yml) to `main`, or run **Deploy OVVA WebXR to Pages** manually from the Actions tab on `main`.
-3. Open the HTTPS URL shown in the completed deployment. For this repository the project site is [chaosikaros.github.io/OVVA/](https://chaosikaros.github.io/OVVA/). All three modes use that address, and an immersive session starts when the user clicks **Enter VR**.
+3. Open the HTTPS URL shown in the completed deployment. All three modes use the same address. An immersive session starts when the user clicks **Enter VR**.
 
 The workflow tests the app and publishes only the [listed public files](tools/public-files.mjs), including the recording and its synthetic exports. Unity assets, developer tools, local test outputs and certificates are excluded. To create the same static site locally, run `npm run build:pages` in this folder. The command prints its output directory. Serve its contents over HTTPS on any static host. Storage is per origin, so switching from a LAN address to Pages starts a separate history. To bring an earlier run across, export its JSON and import it from **History**.
 

@@ -3,6 +3,8 @@
 IEEE VR 2024 (TVCG journal track) paper
 ### [Paper](https://ieeexplore.ieee.org/document/10458404) | [Youtube Video](https://www.youtube.com/watch?v=nSSgNcdocbo) | [B站视频](https://www.bilibili.com/video/BV1xi421d7rt/)
 
+**Try OVVA in your browser** · [https://chaosikaros.github.io/OVVA/webxr/](https://chaosikaros.github.io/OVVA/webxr/)
+
 ### [Introduction of Visual Clarity in VR](https://chaosikaros.github.io/blog/OVVA_Video_EN/) | [VR视觉清晰度的介绍](https://chaosikaros.github.io/blog/OVVA_Video_CN/)
 
 ## Overview
@@ -24,7 +26,7 @@ Our work has identified a gap in having a feasible metric that can measure the v
 
 ## WebXR browser edition
 
-The [WebXR app](./webxr/) brings the two-stage OVVA test to a browser, with English and Chinese instructions. Its [GitHub Pages address](https://chaosikaros.github.io/OVVA/) becomes available after the first deployment. Open the same address on a headset, computer or phone.
+Open [https://chaosikaros.github.io/OVVA/webxr/](https://chaosikaros.github.io/OVVA/webxr/) on a headset, computer or phone to try the two-stage OVVA test. Instructions are available in English and Chinese.
 
 | Open it on | What you can do |
 | --- | --- |
