@@ -1,0 +1,1087 @@
+{
+  "schema": "ovva-webxr/1",
+  "meta": {
+    "mode": "xr",
+    "eye": "Both",
+    "repeats": 0,
+    "device": "",
+    "deviceLabel": "Meta Quest 3",
+    "deviceSource": "emulator-preset",
+    "simulation": {
+      "runtime": "IWER",
+      "version": "2.9.2",
+      "preset": "Meta Quest 3"
+    },
+    "started": "2026-12-06T07:59:43.230Z",
+    "views": {
+      "left": [
+        800,
+        900
+      ],
+      "right": [
+        800,
+        900
+      ]
+    },
+    "rendering": {
+      "framebuffer": [
+        1600,
+        900
+      ],
+      "antialias": true,
+      "fixedFoveation": null,
+      "framebufferScaleFactor": 1
+    },
+    "inputSources": [
+      {
+        "handedness": "left",
+        "targetRayMode": "tracked-pointer",
+        "profiles": [
+          "meta-quest-touch-plus",
+          "oculus-touch-v3",
+          "oculus-touch",
+          "generic-trigger-squeeze-thumbstick"
+        ]
+      },
+      {
+        "handedness": "right",
+        "targetRayMode": "tracked-pointer",
+        "profiles": [
+          "meta-quest-touch-plus",
+          "oculus-touch-v3",
+          "oculus-touch",
+          "generic-trigger-squeeze-thumbstick"
+        ]
+      }
+    ],
+    "ended": "2026-12-06T08:00:45.243Z",
+    "endReason": "field-limit"
+  },
+  "cvva": 0.2993368125523903,
+  "limit": null,
+  "bracket": [
+    1.5,
+    1.505859375
+  ],
+  "rounds": [
+    {
+      "id": 1,
+      "stage": 1,
+      "fov": 5,
+      "rep": 0,
+      "distance": 3,
+      "lo": 0,
+      "hi": 6,
+      "valid": true,
+      "correct": 0,
+      "answered": 1
+    },
+    {
+      "id": 2,
+      "stage": 1,
+      "fov": 5,
+      "rep": 0,
+      "distance": 1.5,
+      "lo": 0,
+      "hi": 3,
+      "valid": true,
+      "correct": 8,
+      "answered": 8
+    },
+    {
+      "id": 3,
+      "stage": 1,
+      "fov": 5,
+      "rep": 0,
+      "distance": 2.25,
+      "lo": 1.5,
+      "hi": 3,
+      "valid": true,
+      "correct": 0,
+      "answered": 1
+    },
+    {
+      "id": 4,
+      "stage": 1,
+      "fov": 5,
+      "rep": 0,
+      "distance": 1.875,
+      "lo": 1.5,
+      "hi": 2.25,
+      "valid": true,
+      "correct": 0,
+      "answered": 1
+    },
+    {
+      "id": 5,
+      "stage": 1,
+      "fov": 5,
+      "rep": 0,
+      "distance": 1.6875,
+      "lo": 1.5,
+      "hi": 1.875,
+      "valid": true,
+      "correct": 0,
+      "answered": 1
+    },
+    {
+      "id": 6,
+      "stage": 1,
+      "fov": 5,
+      "rep": 0,
+      "distance": 1.59375,
+      "lo": 1.5,
+      "hi": 1.6875,
+      "valid": true,
+      "correct": 0,
+      "answered": 1
+    },
+    {
+      "id": 7,
+      "stage": 1,
+      "fov": 5,
+      "rep": 0,
+      "distance": 1.546875,
+      "lo": 1.5,
+      "hi": 1.59375,
+      "valid": true,
+      "correct": 0,
+      "answered": 1
+    },
+    {
+      "id": 8,
+      "stage": 1,
+      "fov": 5,
+      "rep": 0,
+      "distance": 1.5234375,
+      "lo": 1.5,
+      "hi": 1.546875,
+      "valid": true,
+      "correct": 0,
+      "answered": 1
+    },
+    {
+      "id": 9,
+      "stage": 1,
+      "fov": 5,
+      "rep": 0,
+      "distance": 1.51171875,
+      "lo": 1.5,
+      "hi": 1.5234375,
+      "valid": true,
+      "correct": 0,
+      "answered": 1
+    },
+    {
+      "id": 10,
+      "stage": 1,
+      "fov": 5,
+      "rep": 0,
+      "distance": 1.505859375,
+      "lo": 1.5,
+      "hi": 1.51171875,
+      "valid": true,
+      "correct": 0,
+      "answered": 1
+    },
+    {
+      "id": 11,
+      "stage": 2,
+      "fov": 15,
+      "rep": 0,
+      "distance": 1.505859375,
+      "lo": 1.5,
+      "hi": 1.505859375,
+      "valid": true,
+      "correct": 7,
+      "answered": 8
+    },
+    {
+      "id": 12,
+      "stage": 2,
+      "fov": 25,
+      "rep": 0,
+      "distance": 1.505859375,
+      "lo": 1.5,
+      "hi": 1.505859375,
+      "valid": true,
+      "correct": 6,
+      "answered": 8
+    },
+    {
+      "id": 13,
+      "stage": 2,
+      "fov": 35,
+      "rep": 0,
+      "distance": 1.505859375,
+      "lo": 1.5,
+      "hi": 1.505859375,
+      "valid": true,
+      "correct": 5,
+      "answered": 8
+    }
+  ],
+  "trials": [
+    {
+      "round": 1,
+      "trial": 1,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 3,
+      "slot": 3,
+      "azimuth": -1.7677669529663687,
+      "elevation": 1.7677669529663689,
+      "position": [
+        -0.09250133196267295,
+        0.09254537680275236,
+        -2.9971451177441453
+      ],
+      "expected": "down",
+      "response": "right",
+      "correct": false,
+      "latencyMs": 601,
+      "valid": true
+    },
+    {
+      "round": 2,
+      "trial": 1,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.5,
+      "slot": 2,
+      "azimuth": 1.5308084989341916e-16,
+      "elevation": 2.5,
+      "position": [
+        4.003832886399777e-18,
+        0.065429081048004,
+        -1.4985723323727866
+      ],
+      "expected": "up",
+      "response": "up",
+      "correct": true,
+      "latencyMs": 600,
+      "valid": true
+    },
+    {
+      "round": 2,
+      "trial": 2,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.5,
+      "slot": 1,
+      "azimuth": 1.7677669529663689,
+      "elevation": 1.7677669529663687,
+      "position": [
+        0.04625066598133648,
+        0.046272688401376175,
+        -1.4985725588720726
+      ],
+      "expected": "down",
+      "response": "down",
+      "correct": true,
+      "latencyMs": 650,
+      "valid": true
+    },
+    {
+      "round": 2,
+      "trial": 3,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.5,
+      "slot": 6,
+      "azimuth": -4.592425496802574e-16,
+      "elevation": -2.5,
+      "position": [
+        -1.2011498659199329e-17,
+        -0.065429081048004,
+        -1.4985723323727866
+      ],
+      "expected": "right",
+      "response": "right",
+      "correct": true,
+      "latencyMs": 649,
+      "valid": true
+    },
+    {
+      "round": 2,
+      "trial": 4,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.5,
+      "slot": 7,
+      "azimuth": 1.7677669529663684,
+      "elevation": -1.7677669529663693,
+      "position": [
+        0.046250665981336474,
+        -0.046272688401376195,
+        -1.4985725588720726
+      ],
+      "expected": "down",
+      "response": "down",
+      "correct": true,
+      "latencyMs": 652,
+      "valid": true
+    },
+    {
+      "round": 2,
+      "trial": 5,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.5,
+      "slot": 5,
+      "azimuth": -1.7677669529663693,
+      "elevation": -1.7677669529663687,
+      "position": [
+        -0.046250665981336495,
+        -0.046272688401376175,
+        -1.4985725588720726
+      ],
+      "expected": "left",
+      "response": "left",
+      "correct": true,
+      "latencyMs": 650,
+      "valid": true
+    },
+    {
+      "round": 2,
+      "trial": 6,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.5,
+      "slot": 4,
+      "azimuth": -2.5,
+      "elevation": 3.061616997868383e-16,
+      "position": [
+        -0.065429081048004,
+        8.015294557174125e-18,
+        -1.4985723323727866
+      ],
+      "expected": "down",
+      "response": "down",
+      "correct": true,
+      "latencyMs": 648,
+      "valid": true
+    },
+    {
+      "round": 2,
+      "trial": 7,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.5,
+      "slot": 0,
+      "azimuth": 2.5,
+      "elevation": 0,
+      "position": [
+        0.065429081048004,
+        0,
+        -1.4985723323727866
+      ],
+      "expected": "down",
+      "response": "down",
+      "correct": true,
+      "latencyMs": 650,
+      "valid": true
+    },
+    {
+      "round": 2,
+      "trial": 8,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.5,
+      "slot": 3,
+      "azimuth": -1.7677669529663687,
+      "elevation": 1.7677669529663689,
+      "position": [
+        -0.046250665981336474,
+        0.04627268840137618,
+        -1.4985725588720726
+      ],
+      "expected": "up",
+      "response": "up",
+      "correct": true,
+      "latencyMs": 651,
+      "valid": true
+    },
+    {
+      "round": 3,
+      "trial": 1,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 2.25,
+      "slot": 5,
+      "azimuth": -1.7677669529663693,
+      "elevation": -1.7677669529663687,
+      "position": [
+        -0.06937599897200473,
+        -0.06940903260206427,
+        -2.247858838308109
+      ],
+      "expected": "down",
+      "response": "right",
+      "correct": false,
+      "latencyMs": 618,
+      "valid": true
+    },
+    {
+      "round": 4,
+      "trial": 1,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.875,
+      "slot": 1,
+      "azimuth": 1.7677669529663689,
+      "elevation": 1.7677669529663687,
+      "position": [
+        0.057813332476670594,
+        0.057840860501720215,
+        -1.8732156985900907
+      ],
+      "expected": "down",
+      "response": "right",
+      "correct": false,
+      "latencyMs": 600,
+      "valid": true
+    },
+    {
+      "round": 5,
+      "trial": 1,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.6875,
+      "slot": 7,
+      "azimuth": 1.7677669529663684,
+      "elevation": -1.7677669529663693,
+      "position": [
+        0.052031999229003534,
+        -0.05205677445154822,
+        -1.6858941287310818
+      ],
+      "expected": "up",
+      "response": "left",
+      "correct": false,
+      "latencyMs": 599,
+      "valid": true
+    },
+    {
+      "round": 6,
+      "trial": 1,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.59375,
+      "slot": 0,
+      "azimuth": 2.5,
+      "elevation": 0,
+      "position": [
+        0.06951839861350426,
+        0,
+        -1.592233103146086
+      ],
+      "expected": "left",
+      "response": "down",
+      "correct": false,
+      "latencyMs": 582,
+      "valid": true
+    },
+    {
+      "round": 7,
+      "trial": 1,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.546875,
+      "slot": 5,
+      "azimuth": -1.7677669529663693,
+      "elevation": -1.7677669529663687,
+      "position": [
+        -0.04769599929325326,
+        -0.04771870991391918,
+        -1.545402951336825
+      ],
+      "expected": "left",
+      "response": "down",
+      "correct": false,
+      "latencyMs": 599,
+      "valid": true
+    },
+    {
+      "round": 8,
+      "trial": 1,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.5234375,
+      "slot": 6,
+      "azimuth": -4.592425496802574e-16,
+      "elevation": -2.5,
+      "position": [
+        -1.2199178325749318e-17,
+        -0.06645141043937906,
+        -1.5219875250661115
+      ],
+      "expected": "down",
+      "response": "right",
+      "correct": false,
+      "latencyMs": 601,
+      "valid": true
+    },
+    {
+      "round": 9,
+      "trial": 1,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.51171875,
+      "slot": 3,
+      "azimuth": -1.7677669529663687,
+      "elevation": 1.7677669529663689,
+      "position": [
+        -0.046611999309315665,
+        0.04663419377951193,
+        -1.510280156988261
+      ],
+      "expected": "down",
+      "response": "right",
+      "correct": false,
+      "latencyMs": 600,
+      "valid": true
+    },
+    {
+      "round": 10,
+      "trial": 1,
+      "stage": 1,
+      "fov": 5,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 1,
+      "azimuth": 1.7677669529663689,
+      "elevation": 1.7677669529663687,
+      "position": [
+        0.046431332645326076,
+        0.04645344109044405,
+        -1.5044263579301667
+      ],
+      "expected": "up",
+      "response": "left",
+      "correct": false,
+      "latencyMs": 600,
+      "valid": true
+    },
+    {
+      "round": 11,
+      "trial": 1,
+      "stage": 2,
+      "fov": 15,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 1,
+      "azimuth": 5.303300858899107,
+      "elevation": 5.303300858899106,
+      "position": [
+        0.13858770543585858,
+        0.13918349779840883,
+        -1.4929949293678177
+      ],
+      "expected": "left",
+      "response": "left",
+      "correct": true,
+      "latencyMs": 700,
+      "valid": true
+    },
+    {
+      "round": 11,
+      "trial": 2,
+      "stage": 2,
+      "fov": 15,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 7,
+      "azimuth": 5.303300858899105,
+      "elevation": -5.3033008588991075,
+      "position": [
+        0.13858770543585855,
+        -0.1391834977984089,
+        -1.4929949293678177
+      ],
+      "expected": "left",
+      "response": "left",
+      "correct": true,
+      "latencyMs": 750,
+      "valid": true
+    },
+    {
+      "round": 11,
+      "trial": 3,
+      "stage": 2,
+      "fov": 15,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 0,
+      "azimuth": 7.5,
+      "elevation": 0,
+      "position": [
+        0.19655409023761672,
+        0,
+        -1.4929765392953278
+      ],
+      "expected": "up",
+      "response": "up",
+      "correct": true,
+      "latencyMs": 750,
+      "valid": true
+    },
+    {
+      "round": 11,
+      "trial": 4,
+      "stage": 2,
+      "fov": 15,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 5,
+      "azimuth": -5.3033008588991075,
+      "elevation": -5.303300858899106,
+      "position": [
+        -0.13858770543585863,
+        -0.13918349779840883,
+        -1.4929949293678177
+      ],
+      "expected": "left",
+      "response": "left",
+      "correct": true,
+      "latencyMs": 749,
+      "valid": true
+    },
+    {
+      "round": 11,
+      "trial": 5,
+      "stage": 2,
+      "fov": 15,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 2,
+      "azimuth": 4.592425496802575e-16,
+      "elevation": 7.5,
+      "position": [
+        1.1966646729402502e-17,
+        0.19655409023761672,
+        -1.4929765392953278
+      ],
+      "expected": "down",
+      "response": "down",
+      "correct": true,
+      "latencyMs": 751,
+      "valid": true
+    },
+    {
+      "round": 11,
+      "trial": 6,
+      "stage": 2,
+      "fov": 15,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 6,
+      "azimuth": -1.3777276490407722e-15,
+      "elevation": -7.5,
+      "position": [
+        -3.5899940188207495e-17,
+        -0.19655409023761672,
+        -1.4929765392953278
+      ],
+      "expected": "down",
+      "response": "down",
+      "correct": true,
+      "latencyMs": 751,
+      "valid": true
+    },
+    {
+      "round": 11,
+      "trial": 7,
+      "stage": 2,
+      "fov": 15,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 4,
+      "azimuth": -7.5,
+      "elevation": 9.18485099360515e-16,
+      "position": [
+        -0.19655409023761672,
+        2.413981290461426e-17,
+        -1.4929765392953278
+      ],
+      "expected": "left",
+      "response": "left",
+      "correct": true,
+      "latencyMs": 766,
+      "valid": true
+    },
+    {
+      "round": 11,
+      "trial": 8,
+      "stage": 2,
+      "fov": 15,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 3,
+      "azimuth": -5.303300858899106,
+      "elevation": 5.303300858899107,
+      "position": [
+        -0.13858770543585858,
+        0.13918349779840886,
+        -1.4929949293678177
+      ],
+      "expected": "down",
+      "response": "right",
+      "correct": false,
+      "latencyMs": 750,
+      "valid": true
+    },
+    {
+      "round": 12,
+      "trial": 1,
+      "stage": 2,
+      "fov": 25,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 5,
+      "azimuth": -8.838834764831846,
+      "elevation": -8.838834764831843,
+      "position": [
+        -0.22863594452913463,
+        -0.23138375117547702,
+        -1.470305961980916
+      ],
+      "expected": "down",
+      "response": "down",
+      "correct": true,
+      "latencyMs": 700,
+      "valid": true
+    },
+    {
+      "round": 12,
+      "trial": 2,
+      "stage": 2,
+      "fov": 25,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 6,
+      "azimuth": -2.296212748401287e-15,
+      "elevation": -12.5,
+      "position": [
+        -5.891900737849284e-17,
+        -0.3259276217700729,
+        -1.4701644950966184
+      ],
+      "expected": "left",
+      "response": "left",
+      "correct": true,
+      "latencyMs": 767,
+      "valid": true
+    },
+    {
+      "round": 12,
+      "trial": 3,
+      "stage": 2,
+      "fov": 25,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 2,
+      "azimuth": 7.654042494670958e-16,
+      "elevation": 12.5,
+      "position": [
+        1.9639669126164284e-17,
+        0.3259276217700729,
+        -1.4701644950966184
+      ],
+      "expected": "left",
+      "response": "left",
+      "correct": true,
+      "latencyMs": 748,
+      "valid": true
+    },
+    {
+      "round": 12,
+      "trial": 4,
+      "stage": 2,
+      "fov": 25,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 7,
+      "azimuth": 8.838834764831843,
+      "elevation": -8.838834764831846,
+      "position": [
+        0.22863594452913455,
+        -0.2313837511754771,
+        -1.470305961980916
+      ],
+      "expected": "up",
+      "response": "up",
+      "correct": true,
+      "latencyMs": 750,
+      "valid": true
+    },
+    {
+      "round": 12,
+      "trial": 5,
+      "stage": 2,
+      "fov": 25,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 3,
+      "azimuth": -8.838834764831843,
+      "elevation": 8.838834764831844,
+      "position": [
+        -0.22863594452913455,
+        0.23138375117547708,
+        -1.470305961980916
+      ],
+      "expected": "left",
+      "response": "left",
+      "correct": true,
+      "latencyMs": 750,
+      "valid": true
+    },
+    {
+      "round": 12,
+      "trial": 6,
+      "stage": 2,
+      "fov": 25,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 4,
+      "azimuth": -12.5,
+      "elevation": 1.5308084989341915e-15,
+      "position": [
+        -0.3259276217700729,
+        4.0233021507690426e-17,
+        -1.4701644950966184
+      ],
+      "expected": "down",
+      "response": "down",
+      "correct": true,
+      "latencyMs": 751,
+      "valid": true
+    },
+    {
+      "round": 12,
+      "trial": 7,
+      "stage": 2,
+      "fov": 25,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 0,
+      "azimuth": 12.5,
+      "elevation": 0,
+      "position": [
+        0.3259276217700729,
+        0,
+        -1.4701644950966184
+      ],
+      "expected": "left",
+      "response": "down",
+      "correct": false,
+      "latencyMs": 767,
+      "valid": true
+    },
+    {
+      "round": 12,
+      "trial": 8,
+      "stage": 2,
+      "fov": 25,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 1,
+      "azimuth": 8.838834764831844,
+      "elevation": 8.838834764831843,
+      "position": [
+        0.22863594452913458,
+        0.23138375117547702,
+        -1.470305961980916
+      ],
+      "expected": "down",
+      "response": "right",
+      "correct": false,
+      "latencyMs": 749,
+      "valid": true
+    },
+    {
+      "round": 13,
+      "trial": 1,
+      "stage": 2,
+      "fov": 35,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 7,
+      "azimuth": 12.374368670764579,
+      "elevation": -12.374368670764584,
+      "position": [
+        0.3152062767074351,
+        -0.3227032400651801,
+        -1.4367045901127558
+      ],
+      "expected": "down",
+      "response": "down",
+      "correct": true,
+      "latencyMs": 701,
+      "valid": true
+    },
+    {
+      "round": 13,
+      "trial": 2,
+      "stage": 2,
+      "fov": 35,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 4,
+      "azimuth": -17.5,
+      "elevation": 2.1431318985078682e-15,
+      "position": [
+        -0.45282064730038,
+        5.63262301107666e-17,
+        -1.4361636113806309
+      ],
+      "expected": "left",
+      "response": "left",
+      "correct": true,
+      "latencyMs": 753,
+      "valid": true
+    },
+    {
+      "round": 13,
+      "trial": 3,
+      "stage": 2,
+      "fov": 35,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 3,
+      "azimuth": -12.37436867076458,
+      "elevation": 12.374368670764582,
+      "position": [
+        -0.3152062767074351,
+        0.3227032400651801,
+        -1.4367045901127555
+      ],
+      "expected": "right",
+      "response": "right",
+      "correct": true,
+      "latencyMs": 747,
+      "valid": true
+    },
+    {
+      "round": 13,
+      "trial": 4,
+      "stage": 2,
+      "fov": 35,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 2,
+      "azimuth": 1.0715659492539341e-15,
+      "elevation": 17.5,
+      "position": [
+        2.6859640214191646e-17,
+        0.45282064730038,
+        -1.4361636113806309
+      ],
+      "expected": "right",
+      "response": "right",
+      "correct": true,
+      "latencyMs": 767,
+      "valid": true
+    },
+    {
+      "round": 13,
+      "trial": 5,
+      "stage": 2,
+      "fov": 35,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 5,
+      "azimuth": -12.374368670764584,
+      "elevation": -12.37436867076458,
+      "position": [
+        -0.31520627670743523,
+        -0.32270324006518003,
+        -1.4367045901127555
+      ],
+      "expected": "right",
+      "response": "right",
+      "correct": true,
+      "latencyMs": 750,
+      "valid": true
+    },
+    {
+      "round": 13,
+      "trial": 6,
+      "stage": 2,
+      "fov": 35,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 0,
+      "azimuth": 17.5,
+      "elevation": 0,
+      "position": [
+        0.45282064730038,
+        0,
+        -1.4361636113806309
+      ],
+      "expected": "down",
+      "response": "right",
+      "correct": false,
+      "latencyMs": 749,
+      "valid": true
+    },
+    {
+      "round": 13,
+      "trial": 7,
+      "stage": 2,
+      "fov": 35,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 6,
+      "azimuth": -3.214697847761802e-15,
+      "elevation": -17.5,
+      "position": [
+        -8.057892064257493e-17,
+        -0.45282064730038,
+        -1.4361636113806309
+      ],
+      "expected": "up",
+      "response": "left",
+      "correct": false,
+      "latencyMs": 751,
+      "valid": true
+    },
+    {
+      "round": 13,
+      "trial": 8,
+      "stage": 2,
+      "fov": 35,
+      "repetition": 0,
+      "distance": 1.505859375,
+      "slot": 1,
+      "azimuth": 12.374368670764582,
+      "elevation": 12.37436867076458,
+      "position": [
+        0.31520627670743523,
+        0.32270324006518003,
+        -1.4367045901127555
+      ],
+      "expected": "right",
+      "response": "up",
+      "correct": false,
+      "latencyMs": 750,
+      "valid": true
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Keep the upstream bundles byte-identical to the npm releases on all hosts.
+vendor/iwer/iwer-2.9.2.js -text
+vendor/jszip/jszip-3.10.1.min.js -text

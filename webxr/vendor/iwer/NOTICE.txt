@@ -1,0 +1,10 @@
+Immersive Web Emulation Runtime (IWER) 2.9.2
+https://github.com/meta-quest/immersive-web-emulation-runtime
+
+iwer-2.9.2.js is the unmodified build/iwer.module.min.js from npm iwer@2.9.2.
+SHA-256 93d58d3fb6dfec36e8819b5eb3060e619c20efc1b4f2798e41f5c1d2d8d43e3f
+See LICENSE.txt for IWER's MIT license.
+
+The bundle includes gl-matrix (MIT, license in the bundle) and
+webxr-layers-polyfill (Apache License 2.0, see Apache-2.0.txt).
+Their original copyright notices are retained in the JavaScript.

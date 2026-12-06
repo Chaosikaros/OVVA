@@ -1,0 +1,42 @@
+[
+  {
+    "title": "01  测试设置",
+    "seconds": 0.2
+  },
+  {
+    "title": "02  佩戴与说明",
+    "seconds": 7.6
+  },
+  {
+    "title": "03  中心阈值",
+    "seconds": 15.8
+  },
+  {
+    "title": "04  周边清晰度",
+    "seconds": 41.2
+  },
+  {
+    "title": "05  头显内结果卡",
+    "seconds": 67
+  },
+  {
+    "title": "06  网页结果卡",
+    "seconds": 70.9
+  },
+  {
+    "title": "07  详细报告",
+    "seconds": 77
+  },
+  {
+    "title": "07  导出",
+    "seconds": 82.1
+  },
+  {
+    "title": "08  论文对照",
+    "seconds": 84
+  },
+  {
+    "title": "09  完成",
+    "seconds": 92.2
+  }
+]

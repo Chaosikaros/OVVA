@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OVVA · Recorded WebXR session</title>
+<style>
+*{box-sizing:border-box}body{max-width:1120px;margin:0 auto;padding:24px;color:#16303c;background:#f5f5f0;font:16px/1.5 system-ui,sans-serif}h1{margin:.2em 0;font-size:clamp(23px,4vw,36px)}video{width:100%;height:auto;aspect-ratio:16/9;background:#122b38}p{margin:.6em 0 1em}a{color:#216761;margin-right:1em}small{color:#45606c;font-weight:650;letter-spacing:.09em}
+</style>
+<style>
+#chapters{display:flex;gap:6px;flex-wrap:wrap;margin:.55rem 0 1rem}button{color:#184c4c;border:1px solid #b8ccca;border-radius:4px;background:white;padding:5px 8px;cursor:pointer}
+</style>
+<main><small>OVVA &nbsp; / &nbsp; WEBXR</small><h1>Complete simulated session · 完整模拟录像</h1>
+<p>IWER · Meta Quest 3 &nbsp;|&nbsp; 中文操作字幕 · 无旁白</p>
+<video controls playsinline preload="metadata" poster="result-card.png" src="walkthrough.mp4"></video>
+<nav id="chapters" aria-label="Video chapters / 录像章节"></nav>
+<p><a href="../../?example=video#body">Interactive report / 交互报告</a><a href="result-card.png" download>Result card / 结果卡 PNG</a><a href="walkthrough.mp4" download>MP4</a><a href="session.json" download>JSON</a><a href="trials.csv" download>CSV</a></p>
+</main><script type="module">
+const video=document.querySelector('video');
+try{
+  const chapters=await(await fetch('chapters.json')).json();
+  for(const c of chapters){
+    const b=document.createElement('button'),s=Math.floor(c.seconds);
+    b.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+'  '+c.title.replace(/^\d+\s+/,'');
+    b.onclick=()=>{video.currentTime=c.seconds;video.play().catch(()=>{});};
+    document.querySelector('#chapters').append(b);
+  }
+}catch{/* Native video controls work without chapter data. */}
+</script></html>

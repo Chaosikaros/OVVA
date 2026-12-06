@@ -22,7 +22,25 @@ Our work has identified a gap in having a feasible metric that can measure the v
 <img src="./attachments/ReadMe/media/image10.JPG" style="width:100%; height:auto;">
 <img src="./attachments/ReadMe/media/image2.png" style="width:80%; height:auto;">
 
-## Installation & Set-up
+## WebXR browser edition
+
+The [WebXR app](./webxr/) brings the two-stage OVVA test to a browser, with English and Chinese instructions. Its [GitHub Pages address](https://chaosikaros.github.io/OVVA/) becomes available after the first deployment. Open the same address on a headset, computer or phone.
+
+| Open it on | What you can do |
+| --- | --- |
+| A WebXR headset browser or a PC with an active VR headset | Select **Enter VR** to measure central acuity and peripheral clarity. Set the viewing eye and request a render scale from 10% to 500%. The report shows the measured per-eye rendering resolution. |
+| A desktop browser with WebGL and a mouse or trackpad | Select **Start desktop simulation** for a stereo Quest 3 preview. Use Space to continue, the arrow keys to answer and Backspace to repeat or finish. |
+| A touch-only phone without immersive VR, or a browser where XR access is blocked or WebGL is unavailable | Use **2D practice** with on-screen buttons. You can also explore the paper figures or open the recorded example. |
+
+The report includes the Unity-style result card, an optional explanation, a peripheral heatmap and accuracy curves. The central-acuity boxplot overlays eligible headset results from your history on the Study 3 distributions. The overall rank pools all 360 paper sessions and eligible local headset runs across models, resolutions and viewing eyes. Desktop simulations and 2D practice have no rank.
+
+Completed tests stay in **History** in the browser where you took them. Select individual tests or **Select all**, then export a ZIP with one result card per test, a summary CSV, a trial CSV and a restorable JSON backup. You can also download either CSV or the JSON separately. To move results to another device, import the JSON there. **Delete selected** asks for confirmation before permanently removing the selected tests from this browser. Clearing site data can also remove them. No personal scores are uploaded.
+
+- [Watch a complete simulated session](./webxr/examples/recorded-demo/walkthrough.mp4) or [see its result card](./webxr/examples/recorded-demo/result-card.png).
+- For a local preview with Node.js 22 or newer, run `npm --prefix webxr start` from the repository root and open [localhost](http://127.0.0.1:4173/).
+- See the [browser guide](./webxr/README.md) for headset controls, trusted HTTPS on a LAN, and [GitHub Pages setup](./webxr/README.md#deploy-to-github-pages).
+
+## Unity installation and setup
 
 The sample project is built using Unity 2021.3.17f1.
 You can open the sample project directly or import the Unity package.
@@ -35,7 +53,7 @@ You can open the sample project directly or import the Unity package.
 1. Install the above Unity package dependencies.
 2. Import the Unity package of OVVA.
 
-## OVVA Test Procedure
+## Unity test procedure
 
 1. Adjust your HMD to the most comfortable position that allow you to see letter clearly.
 2. The recognition task generates all 8 E letters on a ring first. You can start it by click on the Confirm button. When the test starts, all E letters will disappear and show up one by one randomly. Please indicate the orientation of the current E letter using directional buttons. In the first stage for CVVA measurement, be careful and do not make mistake, it is sensitive to mistakes.
